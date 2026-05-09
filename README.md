@@ -97,6 +97,3 @@ This system uses a three-tier approach to prevent double booking:
 2. **Backend Logic:** The controller checks if `Booking.findOne()` exists before saving.
 3. **Database Level:** A MongoDB unique compound index on `{ expertId, date, timeSlot }` guarantees a 100% collision-proof architecture.
 
-## 📜 License
-
-This project is open-source and available under the [MIT License](LICENSE).
